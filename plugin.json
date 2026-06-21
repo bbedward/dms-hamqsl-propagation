@@ -1,0 +1,22 @@
+{
+  "id": "hamqslPropagation",
+  "name": "HamQSL Propagation",
+  "description": "DankBar widget for HamQSL solar-terrestrial and ham radio propagation data",
+  "version": "0.1.0",
+  "author": "devnullvoid",
+  "icon": "wb_sunny",
+  "type": "widget",
+  "capabilities": [
+    "dankbar-widget",
+    "ham-radio",
+    "propagation"
+  ],
+  "component": "./HamQSLPropagationWidget.qml",
+  "settings": "./HamQSLPropagationSettings.qml",
+  "requires_dms": ">=0.0.28",
+  "permissions": [
+    "settings_read",
+    "settings_write",
+    "network"
+  ]
+}
