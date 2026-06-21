@@ -323,8 +323,11 @@ PluginComponent {
 
         Column {
             anchors.fill: parent
-            anchors.margins: Theme.spacingS
-            spacing: 2
+            anchors.leftMargin: Theme.spacingS
+            anchors.rightMargin: Theme.spacingS
+            anchors.topMargin: Math.max(0, Theme.spacingS - 3)
+            anchors.bottomMargin: Theme.spacingS + 3
+            spacing: 1
 
             StyledText {
                 width: parent.width
@@ -538,6 +541,7 @@ PluginComponent {
 
                     Row {
                         width: parent.width
+                        spacing: Theme.spacingM
 
                         StyledText {
                             width: parent.width - 112 - Theme.spacingM * 2
